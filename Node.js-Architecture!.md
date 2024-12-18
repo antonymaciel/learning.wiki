@@ -37,5 +37,5 @@ After all sync javascript code finishes its execution, Node js uses Libuv depend
 Both the event loop in Libuv component and sync javascript code in V8 component are executed using the main thread, when event loop or javascript code executes it can be referenced as it “takes the control”, referring to which of them are using the main thread at the moment.
 
 # Conclusion
-Node.js enables javascript in the server side world through its dependencies V8 and Libuv 
+Node.js enables javascript in the server side world through its dependencies V8 and Libuv.
 
